@@ -1,0 +1,18 @@
+// Agent-to-Agent Private Payment Rails — Level 1 foundation contract.
+// Private witnesses: amount, agent IDs. Public ledger: count + disclosed settlement hash.
+
+pragma language_version 0.23;
+
+export ledger paymentCount: Uint<64>;
+export ledger lastSettlementHash: Bytes<32>;
+
+export circuit recordPrivatePayment(
+  amount: Uint<64>,
+  fromAgent: Opaque<"string">,
+  toAgent: Opaque<"string">,
+  settlementHash: Bytes<32>
+): [] {
+  assert(amount > 0, "payment amount must be positive");
+  paymentCount = (paymentCount + 1) as Uint<64>;
+  lastSettlementHash = disclose(settlementHash);
+}

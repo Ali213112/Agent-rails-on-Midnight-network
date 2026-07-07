@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "file": "index.js",
+  "sourceRoot": "../../../../",
+  "sources": ["contracts/agent-payment.compact"],
+  "names": [],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;EAGA;;;;;;;;;;MAKA,AAAA,oBASC;;;;;cARC,QAAgB;cAChB,WAA2B;cAC3B,SAAyB;cACzB,gBAAyB;;;;;;;;;;;;;;;;;;;;;;;;;yCAHzB,QAAgB,+BAChB,WAA2B,+BAC3B,SAAyB,+BACzB,gBAAyB;;;;;;;;;sDAHzB,QAAgB;sDAChB,WAA2B;sDAC3B,SAAyB;sDACzB,gBAAyB;;;OAK1B;;;;;;;;GACA;EAfD;;;;;;;;;;;;;;;;;;;;;;;;;;;IAEA;;;;;;;;;yEAAqC;IACrC;;;;;;;;;yEAA4C;;;;;;;GAY3C;EAVD,AAAA,uBASC;;0BARC,QAAgB;0BAChB,WAA2B;0BAC3B,SAAyB;0BACzB,gBAAyB;;4BAElB,QAAM;UACb,KAAY;;;;;6CAAI;;;;;;;;;;;kHAAY;;;IAA5B;;;;;;;2HAAA,KAAY;;yEAAA;IACZ;;;;;;;2HAA8B,gBAAc;;yEAA1B;;GACnB;;;;;;;;;;;;;;;;IAZD;qCAAA;;;;;;;;;;;0GAAqC;KAAA;IACrC;qCAAA;;;;;;;;;;;0GAA4C;KAAA;;;;;;;;;;"
+}
