@@ -1,0 +1,11 @@
+# Preview wallet for deploy (public address only)
+
+Wallet name: `preview-submitter`
+
+Fund at: https://faucet.preview.midnight.network/
+
+```
+mn_addr_preview1wxfmt2zgly0rm7daaspnt8ajv7p4d6j8yuuskz2a5f3cjvqpsxtq2jqy7q
+```
+
+Seed and mnemonic are only in WSL `~/.midnight/wallets/preview-submitter.json` — never commit that file.

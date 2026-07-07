@@ -1,0 +1,21 @@
+$ npm run compile
+
+> agent-rails-on-midnight-network@0.1.0 compile
+> compact compile contracts/agent-payment.compact contracts/managed/agent-payment
+
+Compiling 1 circuits:
+  circuit "recordPrivatePayment" (compiled successfully)
+
+Generated artifacts:
+  contracts/managed/agent-payment/
+  ├── compiler/contract-info.json
+  ├── contract/index.js
+  ├── keys/recordPrivatePayment.prover
+  ├── keys/recordPrivatePayment.verifier
+  └── zkir/recordPrivatePayment.zkir
+
+Circuit details (from contract-info.json):
+  - recordPrivatePayment(amount: Uint, fromAgent: Opaque<string>, toAgent: Opaque<string>, settlementHash: Bytes<32>)
+  - Public ledger: paymentCount, lastSettlementHash
+  - compiler-version: 0.31.1
+  - language-version: 0.23.0

@@ -1,0 +1,24 @@
+# Preview deployment — agent-payment
+
+Network: **preview**  
+Wallet: `preview-submitter`  
+Deployed: 2026-07-07 (Vitest `npm run test:preview`)
+
+## Contract address
+
+```
+c0bd5506c730bf9a1fef1bab0242e09afdd165100baafe21cd6411c7746eae84
+```
+
+## Wallet address (public)
+
+```
+mn_addr_preview1wxfmt2zgly0rm7daaspnt8ajv7p4d6j8yuuskz2a5f3cjvqpsxtq2jqy7q
+```
+
+## Test results
+
+- Deploys the contract — passed
+- Records a private agent payment with disclosed settlement hash — passed
+
+Log: `docs/preview-deploy.log`
