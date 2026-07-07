@@ -1,0 +1,11 @@
+# Preprod wallet (public address only)
+
+Wallet name: `preprod-user`
+
+Fund at: https://faucet.preprod.midnight.network/
+
+```
+mn_addr_preprod12wuu8vprc7av5ljfk7tuaa4x0cu8msmlkxfleqlhwlv5wdjm2vnqgfu6q2
+```
+
+Seed and mnemonic are only in WSL `~/.midnight/wallets/preprod-user.json` — never commit that file.

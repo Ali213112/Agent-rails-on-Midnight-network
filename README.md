@@ -105,7 +105,7 @@ This project follows the [Midnight deploy guide](https://docs.midnight.network/g
 | **Network** | Preview |
 | **Contract address** | `c0bd5506c730bf9a1fef1bab0242e09afdd165100baafe21cd6411c7746eae84` |
 
-Screenshot: `docs/screenshots/deploy-preprod.png` (Preview deploy output with address and passing tests).
+Screenshot: `docs/screenshots/deploy-preview.png` (Preview deploy output with address and passing tests).
 
 ### Steps
 
@@ -165,7 +165,7 @@ docs/
   preview-contract-address.txt
   screenshots/
     compile.png
-    deploy-preprod.png
+    deploy-preview.png
 ```
 
 ## Submission checklist (New Moon)
@@ -179,7 +179,7 @@ Requirements from Rise In Level 1:
 - [x] Initial product idea (this README)
 - [x] Setup instructions (how to run locally)
 - [x] Screenshot: successful compile output (`docs/screenshots/compile.png`)
-- [x] Screenshot: deploy with contract address (`docs/screenshots/deploy-preprod.png`)
+- [x] Screenshot: deploy with contract address (`docs/screenshots/deploy-preview.png`)
 - [x] README section: public state vs private witness (above)
 - [ ] Minimum **5 meaningful commits** on public GitHub (push when ready)
 

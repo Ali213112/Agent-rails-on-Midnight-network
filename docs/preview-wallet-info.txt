@@ -1,0 +1,4 @@
+mn_addr_preview1p4vt9437r8ngdss7ek547ekhaxskxgyj5jvydzw0qstf95kfktpsm8le9h
+
+Preview wallet: preview-deployer
+Fund: https://faucet.preview.midnight.network/
